@@ -4,7 +4,7 @@ import PackageDescription
 
 let package = Package(
     name: "JWTDecode",
-    platforms: [.iOS(.v15), .macOS(.v12), .tvOS(.v15), .watchOS(.v8), .visionOS(.v1)],
+    platforms: [.iOS(.v17), .macOS(.v14), .tvOS(.v17), .watchOS(.v10), .visionOS(.v1)],
     products: [.library(name: "JWTDecode", targets: ["JWTDecode"])],
     dependencies: [
         .package(url: "https://github.com/Quick/Quick.git", .upToNextMajor(from: "7.0.0")),
