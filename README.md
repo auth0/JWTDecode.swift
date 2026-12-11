@@ -30,8 +30,8 @@ Migrating from v3? Check the [Migration Guide](V4_MIGRATION_GUIDE.md).
 
 ### Requirements
 
-- iOS 15.0+ / macOS 12.0+ / tvOS 15.0+ / watchOS 8.0+ / visionOS 1.0+
-- Xcode 26.x
+- iOS 17.0+ / macOS 14.0+ / tvOS 17.0+ / watchOS 10.0+ / visionOS 1.0+
+- Xcode 27.x
 - Swift 6.0+
 
 ### Installation
@@ -179,7 +179,7 @@ The minimum supported Swift minor version is the one released with the oldest-su
 
 We support only the last four major versions of any platform, including the current major version.
 
-Once a platform version becomes unsupported, dropping it from JWTDecode.swift **will not be considered a breaking change**, and will be done in a **minor** release. For example, iOS 15 will cease to be supported when iOS 19 gets released, and JWTDecode.swift will be able to drop it in a minor release.
+Once a platform version becomes unsupported, dropping it from JWTDecode.swift **will not be considered a breaking change**, and will be done in a **minor** release. For example, iOS 17 will cease to be supported when iOS 28 gets released, and JWTDecode.swift will be able to drop it in a minor release.
 
 In the case of macOS, the yearly named releases are considered a major platform version for the purposes of this Policy, regardless of the actual version numbers.
 
