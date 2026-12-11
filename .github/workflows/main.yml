@@ -18,7 +18,7 @@ env:
 jobs:
     test:
         name: Test on ${{ matrix.platform.os }} using Xcode ${{ matrix.xcode }}
-        runs-on: macos-26
+        runs-on: xcode-27
 
         env:
             xcodeproj: JWTDecode.xcodeproj
@@ -30,7 +30,7 @@ jobs:
               - { os: macOS, scheme: JWTDecode-macOS }
               - { os: tvOS, scheme: JWTDecode-tvOS }
             xcode:
-              - '26.6'
+              - '27.2'
 
         steps:
             - name: Checkout
@@ -61,12 +61,12 @@ jobs:
 
     test-package:
         name: Test Swift package using Xcode ${{ matrix.xcode }}
-        runs-on: macos-26
+        runs-on: xcode-27
 
         strategy:
           matrix:
             xcode:
-              - '26.6'
+              - '27.2'
 
         steps:
             - name: Checkout
