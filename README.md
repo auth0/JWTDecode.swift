@@ -55,7 +55,7 @@ Then, select the dependency rule and press **Add Package**.
 Add the following line to your `Cartfile`:
 
 ```text
-github "auth0/JWTDecode.swift" ~> 4.0
+github "auth0/JWTDecode.swift" ~> 4.1
 ```
 
 Then, run `carthage bootstrap --use-xcframeworks`.

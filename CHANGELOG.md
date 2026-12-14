@@ -1,5 +1,11 @@
 # Change Log
 
+## [4.1.0](https://github.com/auth0/JWTDecode.swift/tree/4.1.0) (2026-12-14)
+[Full Changelog](https://github.com/auth0/JWTDecode.swift/compare/4.0.0...4.1.0)
+
+**Changed**
+- chore: align minimum deployment targets and CI with Xcode 27.2 [\#405](https://github.com/auth0/JWTDecode.swift/pull/405) ([NandanPrabhu](https://github.com/NandanPrabhu))
+
 ## [4.0.0](https://github.com/auth0/JWTDecode.swift/tree/4.0.0) (2026-02-23)
 [Full Changelog](https://github.com/auth0/JWTDecode.swift/compare/4.0.0-beta.0...4.0.0)
 
