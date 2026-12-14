@@ -1,10 +1,11 @@
 {
   "files": {
     "JWTDecode/Info.plist": [],
+    "JWTDecode/Version.swift": [],
     "README.md": [
       "~> {MAJOR}.{MINOR}"
     ]
   },
-  "postbump": "bundle update && bundle exec fastlane ios build_docs",
+  "postbump": "bundle update",
   "prefixVersion": false
 }
