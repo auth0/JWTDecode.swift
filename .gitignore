@@ -89,4 +89,5 @@ fastlane/README.md
 timeline.xctimeline
 
 # Documentation generation
+/docs/
 docs.archive/
