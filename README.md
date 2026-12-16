@@ -1,6 +1,6 @@
 ![JWTDecode.swift](https://cdn.auth0.com/website/sdks/banners/jwtdecode-swift-banner.png)
 
-![Version](https://img.shields.io/cocoapods/v/JWTDecode.svg?style=flat)
+![Version](https://img.shields.io/github/v/release/auth0/JWTDecode.swift?style=flat)
 ![Build Status](https://img.shields.io/github/actions/workflow/status/auth0/JWTDecode.swift/main.yml?style=flat)
 [![Coverage Status](https://img.shields.io/codecov/c/github/auth0/JWTDecode.swift/master.svg?style=flat)](https://codecov.io/github/auth0/JWTDecode.swift)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/auth0/JWTDecode.swift)
@@ -9,6 +9,9 @@
 📚 [**Documentation**](#documentation) • 🚀 [**Getting Started**](#getting-started) • 📃 [**Support Policy**](#support-policy) • 💬 [**Feedback**](#feedback)
 
 **This library doesn't validate the JWT. Any well-formed JWT can be decoded from Base64URL.**
+
+> [!IMPORTANT]
+> **CocoaPods support has effectively stopped.** New releases of JWTDecode.swift are no longer published to CocoaPods and are available only through [Swift Package Manager](#swift-package-manager) and [Carthage](#carthage).
 
 Migrating from v3? Check the [Migration Guide](V4_MIGRATION_GUIDE.md).
 
@@ -27,8 +30,8 @@ Migrating from v3? Check the [Migration Guide](V4_MIGRATION_GUIDE.md).
 
 ### Requirements
 
-- iOS 15.0+ / macOS 12.0+ / tvOS 15.0+ / watchOS 8.0+ / visionOS 1.0+
-- Xcode 26.x
+- iOS 17.0+ / macOS 14.0+ / tvOS 17.0+ / watchOS 10.0+ / visionOS 1.0+
+- Xcode 27.x
 - Swift 6.0+
 
 ### Installation
@@ -47,22 +50,12 @@ https://github.com/auth0/JWTDecode.swift
 
 Then, select the dependency rule and press **Add Package**.
 
-#### Cocoapods
-
-Add the following line to your `Podfile`:
-
-```ruby
-pod 'JWTDecode', '~> 4.0'
-```
-
-Then, run `pod install`.
-
 #### Carthage
 
 Add the following line to your `Cartfile`:
 
 ```text
-github "auth0/JWTDecode.swift" ~> 4.0
+github "auth0/JWTDecode.swift" ~> 4.1
 ```
 
 Then, run `carthage bootstrap --use-xcframeworks`.
@@ -186,7 +179,7 @@ The minimum supported Swift minor version is the one released with the oldest-su
 
 We support only the last four major versions of any platform, including the current major version.
 
-Once a platform version becomes unsupported, dropping it from JWTDecode.swift **will not be considered a breaking change**, and will be done in a **minor** release. For example, iOS 15 will cease to be supported when iOS 19 gets released, and JWTDecode.swift will be able to drop it in a minor release.
+Once a platform version becomes unsupported, dropping it from JWTDecode.swift **will not be considered a breaking change**, and will be done in a **minor** release. For example, iOS 17 will cease to be supported when iOS 28 gets released, and JWTDecode.swift will be able to drop it in a minor release.
 
 In the case of macOS, the yearly named releases are considered a major platform version for the purposes of this Policy, regardless of the actual version numbers.
 
