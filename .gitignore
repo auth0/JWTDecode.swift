@@ -90,3 +90,5 @@ timeline.xctimeline
 
 # Documentation generation
 docs.archive/
+docs_build/
+docs_build_root/
