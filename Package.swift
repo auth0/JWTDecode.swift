@@ -15,7 +15,7 @@ let package = Package(
             name: "JWTDecode",
             dependencies: [],
             path: "JWTDecode",
-            exclude: ["Info.plist"]),
+            exclude: ["Info.plist", "Version.swift"]),
         .testTarget(
             name: "JWTDecode.swiftTests",
             dependencies: [
